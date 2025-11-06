@@ -1,0 +1,22 @@
+# Virtual Environment
+venv/
+env/
+*.pyc
+__pycache__/
+
+# Streamlit
+.streamlit/
+
+# Todo data (user's personal todos)
+todos.json
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
